@@ -1,0 +1,26 @@
+\begin{table*}[!t]
+\centering
+\caption{Comparison with state-of-the-art baselines on the test set. All rates are macro-averaged one-vs-rest percentages: TPR (sensitivity/recall), TNR (specificity), FPR, FNR; ER: overall error rate (1 $-$ accuracy). Best value per column in bold.}
+\label{tab:comparison}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccccccc}
+\toprule
+Model & Acc. & Prec. & TPR & TNR & FPR & FNR & ER & F1 & AUC & $\kappa$ & MCC & Params (M) & GFLOPs & Lat. (ms) \\
+\midrule
+\multicolumn{15}{l}{\textit{CNN-based}} \\
+ConvNeXt V2-T & 89.00 & 90.20 & 89.42 & 98.46 & 1.54 & 10.58 & 11.00 & 89.55 & 0.9679 & 0.8600 & 0.8605 & 27.87 & 13.09 & 4.70 \\
+InceptionNeXt-T & 89.63 & \textbf{91.11} & 89.70 & 98.56 & 1.44 & 10.30 & 10.37 & \textbf{90.28} & 0.9721 & 0.8683 & 0.8688 & 25.77 & 12.30 & 2.42 \\
+MobileNetV4-M & 88.52 & 90.12 & 87.97 & 98.38 & 1.62 & 12.03 & 11.48 & 88.95 & 0.9755 & 0.8536 & 0.8538 & \textbf{8.45} & \textbf{2.43} & 3.91 \\
+\midrule
+\multicolumn{15}{l}{\textit{Transformer-based}} \\
+Hiera-T & 88.04 & 87.17 & 84.61 & 98.37 & 1.63 & 15.39 & 11.96 & 85.47 & 0.9686 & 0.8479 & 0.8481 & 27.73 & 15.51 & 3.40 \\
+DINOv2 ViT-S/14 & 87.40 & 85.62 & 86.91 & 98.29 & 1.71 & 13.09 & 12.60 & 86.14 & 0.9746 & 0.8402 & 0.8404 & 21.84 & 22.52 & \textbf{1.81} \\
+\midrule
+\multicolumn{15}{l}{\textit{Proposed}} \\
+AGL-RetNet (Ours) & \textbf{90.27} & 90.57 & \textbf{90.26} & \textbf{98.67} & \textbf{1.33} & \textbf{9.74} & \textbf{9.73} & 90.25 & \textbf{0.9831} & \textbf{0.8767} & \textbf{0.8777} & 32.77 & 22.05 & 10.49 \\
+\bottomrule
+\end{tabular}
+}
+\par\vspace{2pt}{\footnotesize Latency: batch size 1, bfloat16, single GPU. Lower is better for FPR, FNR, ER, Params, GFLOPs and latency.\par}
+\end{table*}

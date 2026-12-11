@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering
+\caption{Test-set performance with 95\% confidence intervals from 1000 stratified bootstrap resamples.}
+\label{tab:ci}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccc}
+\toprule
+Model & Accuracy (\%) & Macro-F1 (\%) & Macro-AUC \\
+\midrule
+ConvNeXt V2-T & 89.00 [86.76, 91.23] & 89.55 [86.77, 92.15] & 0.9679 [0.9520, 0.9815] \\
+InceptionNeXt-T & 89.63 [87.24, 91.87] & \textbf{90.28 [87.32, 92.82]} & 0.9721 [0.9533, 0.9871] \\
+MobileNetV4-M & 88.52 [86.12, 90.91] & 88.95 [86.02, 91.61] & 0.9755 [0.9622, 0.9865] \\
+Hiera-T & 88.04 [85.49, 90.27] & 85.47 [81.10, 88.89] & 0.9686 [0.9520, 0.9824] \\
+DINOv2 ViT-S/14 & 87.40 [84.69, 89.79] & 86.14 [82.52, 89.15] & 0.9746 [0.9622, 0.9843] \\
+AGL-RetNet (Ours) & \textbf{90.27 [88.04, 92.50]} & 90.25 [87.35, 92.97] & \textbf{0.9831 [0.9743, 0.9903]} \\
+\bottomrule
+\end{tabular}
+\end{table}

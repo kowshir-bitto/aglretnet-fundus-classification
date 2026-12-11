@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\centering
+\caption{Statistical comparison of AGL-RetNet against each model on the test set. $n_{01}$/$n_{10}$: images only the proposed / only the other model classifies correctly (McNemar's test; exact binomial when $n_{01}+n_{10}<25$). $\Delta$: proposed minus other, with paired stratified bootstrap (1000 resamples) CIs and two-sided $p$-values. $^{*}$\,$p<0.05$.}
+\label{tab:significance}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+vs. & $n_{01}$ & $n_{10}$ & McNemar $p$ & $\Delta$F1 (pp) [95\% CI] & $p$ & $\Delta$AUC [95\% CI] & $p$ \\
+\midrule
+ConvNeXt V2-T & 23 & 15 & 0.256 & +0.70 [-1.89, +3.34] & 0.580 & +0.0152 [+0.0061, +0.0262] & <0.001$^{*}$ \\
+InceptionNeXt-T & 18 & 14 & 0.596 & -0.03 [-1.58, +1.61] & 0.982 & +0.0110 [+0.0003, +0.0238] & 0.044$^{*}$ \\
+MobileNetV4-M & 29 & 18 & 0.145 & +1.30 [-1.19, +3.86] & 0.280 & +0.0075 [+0.0003, +0.0159] & 0.042$^{*}$ \\
+Hiera-T & 36 & 22 & 0.088 & +4.78 [+1.35, +9.05] & 0.010$^{*}$ & +0.0144 [+0.0042, +0.0260] & 0.002$^{*}$ \\
+DINOv2 ViT-S/14 & 32 & 14 & 0.012$^{*}$ & +4.11 [+1.62, +7.06] & <0.001$^{*}$ & +0.0085 [-0.0008, +0.0206] & 0.092 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

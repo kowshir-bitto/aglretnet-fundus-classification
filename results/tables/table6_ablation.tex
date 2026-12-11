@@ -1,0 +1,18 @@
+\begin{table*}[!t]
+\centering
+\caption{Ablation study of AGL-RetNet components (test set). $\Delta$F1: change in macro-F1 (percentage points) relative to the previous row.}
+\label{tab:ablation}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ccccc|cccccc}
+\toprule
+Global & Vessel & AGZ & GLAF & CB-Focal & Acc. (\%) & F1 (\%) & AUC & Params (M) & GFLOPs & $\Delta$F1 \\
+\midrule
+\checkmark &  &  &  &  & 88.68 & 88.32 & 0.9759 & 27.87 & 13.09 & -- \\
+\checkmark & \checkmark & \checkmark & \checkmark &  & \textbf{90.91} & \textbf{90.42} & 0.9663 & 32.77 & 22.05 & +2.09 \\
+\checkmark & \checkmark & \checkmark & \checkmark & \checkmark & 90.27 & 90.25 & \textbf{0.9831} & 32.77 & 22.05 & -0.16 \\
+\bottomrule
+\end{tabular}
+}
+\par\vspace{2pt}{\footnotesize Global: global backbone branch; Vessel: vessel-map input channel; AGZ: Anatomy-Guided Zoom local branch; GLAF: Global--Local Attention Fusion; CB-Focal: class-balanced focal loss.\par}
+\end{table*}

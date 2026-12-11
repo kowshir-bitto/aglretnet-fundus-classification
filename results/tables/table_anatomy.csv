@@ -1,0 +1,11 @@
+cls,abbr,n,od_any_box,od_box1,macula_any_box,macula_box1,od_or_macula_any_box,median_box1_od_dist
+Central Serous Chorioretinopathy,CSCR,12,33.33,25.0,91.67,41.67,91.67,0.32
+Diabetic Retinopathy,DR,211,39.81,24.17,52.61,25.12,73.93,0.29
+Disc Edema,DE,16,56.25,43.75,25.0,12.5,62.5,0.2
+Glaucoma,GL,140,66.43,47.86,50.71,22.86,85.0,0.2
+Healthy,HE,117,70.09,48.72,41.88,20.51,88.03,0.19
+Macular Scar,MS,50,68.0,38.0,54.0,26.0,88.0,0.24
+Myopia,MY,45,46.67,33.33,60.0,37.78,86.67,0.22
+Retinal Detachment,RD,18,38.89,22.22,50.0,38.89,66.67,0.27
+Retinitis Pigmentosa,RP,18,0.0,0.0,22.22,11.11,22.22,0.44
+All,All,627,53.27,35.57,49.92,24.72,79.43,0.23

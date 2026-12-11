@@ -1,0 +1,12 @@
+Class,Abbreviation,Original,Clean,Train,Val,Test,Description
+Central Serous Chorioretinopathy,CSCR,101,76,53,11,12,Serous detachment of the neurosensory retina at the macula
+Diabetic Retinopathy,DR,1509,1408,986,211,211,"Microaneurysms, haemorrhages and exudates due to diabetes"
+Disc Edema,DE,127,106,74,16,16,Swollen optic disc with blurred margins
+Glaucoma,GL,1349,932,652,140,140,Optic neuropathy with an enlarged cup-to-disc ratio
+Healthy,HE,1024,782,547,118,117,No visible retinal pathology
+Macular Scar,MS,444,332,232,50,50,Fibrotic or atrophic scarring at the macula
+Myopia,MY,500,300,210,45,45,Fundus tessellation and peripapillary atrophy
+Retinal Detachment,RD,125,118,83,17,18,Neurosensory retina separated from the pigment epithelium
+Retinitis Pigmentosa,RP,139,124,87,19,18,Inherited rod–cone dystrophy with bone-spicule pigment
+Pterygium,PTE,17,0,-,-,-,Conjunctival growth onto the cornea (anterior segment; excluded)
+Total,,5335,4178,2924,627,627,

@@ -1,0 +1,20 @@
+\begin{table*}[!t]
+\centering
+\caption{Per-class F1-score (\%) of all models on the test set. Best per column in bold.}
+\label{tab:perclass_f1_all}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccc}
+\toprule
+Model & CSCR & DR & DE & GL & HE & MS & MY & RD & RP & Macro \\
+\midrule
+ConvNeXt V2-T & 84.62 & 95.26 & 96.77 & 83.75 & 85.14 & 80.43 & \textbf{88.10} & 94.74 & \textbf{97.14} & 89.55 \\
+InceptionNeXt-T & \textbf{86.96} & 95.53 & 96.77 & 84.33 & 85.83 & 84.31 & 87.06 & 97.30 & 94.44 & \textbf{90.28} \\
+MobileNetV4-M & 83.33 & 94.64 & \textbf{100.00} & 83.75 & 87.03 & 76.77 & 80.95 & \textbf{100.00} & 94.12 & 88.95 \\
+Hiera-T & 70.00 & \textbf{96.44} & 94.12 & 83.57 & 85.60 & 80.00 & 76.19 & \textbf{100.00} & 83.33 & 85.47 \\
+DINOv2 ViT-S/14 & 69.23 & 95.22 & 96.97 & 81.29 & 86.89 & 77.55 & 76.19 & \textbf{100.00} & 91.89 & 86.14 \\
+AGL-RetNet (Ours) & \textbf{86.96} & 95.98 & 96.77 & \textbf{85.38} & \textbf{88.10} & \textbf{85.15} & 84.44 & \textbf{100.00} & 89.47 & 90.25 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

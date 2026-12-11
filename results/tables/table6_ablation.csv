@@ -1,0 +1,4 @@
+Variant,Run,Global,Vessel,AGZ,GLAF,CB-Focal,Accuracy (%),F1 (%),AUC,Params (M),GFLOPs,dF1 (pp)
+Global branch only,agl_global,✓,,,,,88.68,88.32,0.9759,27.8734,13.0916,
+"+ Vessel map, AGZ and GLAF",agl_glaf,✓,✓,✓,✓,,90.91,90.42,0.9663,32.7721,22.0533,2.09
++ Class-balanced focal loss,aglretnet,✓,✓,✓,✓,✓,90.27,90.25,0.9831,32.7721,22.0533,-0.16
