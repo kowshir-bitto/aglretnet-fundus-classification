@@ -137,16 +137,3 @@ python xai.py --model aglretnet
 Model names for `--model`: `aglretnet`, `agl_global`, `agl_glaf`, `convnextv2_tiny`, `inceptionnext_tiny`, `mobilenetv4_medium`, `hiera_tiny`, `dinov2_vits14`.
 
 Default hyperparameters (`src/config.py`): 20 epochs, batch size 32, AdamW with lr 1e-4 and weight decay 0.05, 1 warm-up epoch, 800 images sampled per class per epoch, seed 42.
-
-## Citation
-
-If you use this code, please cite our paper:
-
-```bibtex
-@article{aglretnet,
-  title   = {AGL-RetNet: Anatomy-Guided Global-Local Attention Network for Multi-Disease Fundus Classification},
-  author  = {},
-  journal = {},
-  year    = {}
-}
-```
